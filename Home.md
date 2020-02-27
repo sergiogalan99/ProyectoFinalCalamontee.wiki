@@ -13,5 +13,8 @@ Cada noticia y evento tendrá una fecha de eliminación que no será publica par
 Todos los deterioros se quedarán subidos hasta que el administrador los elimine (se entiende que cuando los elimine será por que esta solucionado u otros).
 
 
-# Casos de Uso
-1
+# Historias de Usuario
+* ## HU Acceder usuario 01
+Yo como usuario quiero acceder a la plataforma para gestionar mi perfil
+Conversation
+Lo primero que debe aparecer es la posibilidad de ingresar en el sistema con mi nombre de usuario y contraseña. 
