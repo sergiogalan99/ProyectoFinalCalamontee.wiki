@@ -1,4 +1,4 @@
-#  Calamonte Ciudad Amiga
+![](https://imagenes.heraldo.es/files/image_990_v1/files/fp/uploads/imagenes/2020/01/21/interfaz-de-la-aplicacion-linea-verde-para-alcorisa.r_d.346-993-13885.jpeg)#  Calamonte Ciudad Amiga
 
 Mi aplicación será un entorno donde se puedan ver las noticias  y eventos de Calamonte. 
 
