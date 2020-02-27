@@ -40,3 +40,6 @@ Se eliminaran automáticamente cuando llegue dicha fecha.
 
 
 # Capturas simuladas de la APP
+![](https://huelvaya.es/wp-content/uploads/2019/01/Incidencia-Linea-Verde-702x336.png)
+
+![Cuando te metes en la pestañas de imperfecciones para enviar una foto te pregunta de que se trata](https://static.malaga.es/municipios/subidas/imagenes/3/5/arc_146953_g.jpg)
