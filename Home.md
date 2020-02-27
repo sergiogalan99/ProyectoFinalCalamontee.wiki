@@ -11,3 +11,7 @@ Todos los usuarios podrán subir deterioros y eventos del pueblo. Las noticias s
 Cada noticia y evento tendrá una fecha de eliminación que no será publica para nadie solo será interna y se borrará automáticamente cuando llegue esa fecha.
 
 Todos los deterioros se quedarán subidos hasta que el administrador los elimine (se entiende que cuando los elimine será por que esta solucionado u otros).
+
+
+# Casos de Uso
+1
