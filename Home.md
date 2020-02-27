@@ -1,4 +1,4 @@
-![](https://imagenes.heraldo.es/files/image_990_v1/files/fp/uploads/imagenes/2020/01/21/interfaz-de-la-aplicacion-linea-verde-para-alcorisa.r_d.346-993-13885.jpeg)#  Calamonte Ciudad Amiga
+#  Calamonte Ciudad Amiga
 
 Mi aplicación será un entorno donde se puedan ver las noticias  y eventos de Calamonte. 
 
@@ -43,3 +43,5 @@ Se eliminaran automáticamente cuando llegue dicha fecha.
 ![](https://huelvaya.es/wp-content/uploads/2019/01/Incidencia-Linea-Verde-702x336.png)
 
 ![Cuando te metes en la pestañas de imperfecciones para enviar una foto te pregunta de que se trata](https://static.malaga.es/municipios/subidas/imagenes/3/5/arc_146953_g.jpg)
+
+![](https://imagenes.heraldo.es/files/image_990_v1/files/fp/uploads/imagenes/2020/01/21/interfaz-de-la-aplicacion-linea-verde-para-alcorisa.r_d.346-993-13885.jpeg)
