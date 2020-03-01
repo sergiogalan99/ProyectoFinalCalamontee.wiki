@@ -6,10 +6,9 @@ Mi aplicación será un entorno de imperfecciones, el cual contará con un nativ
 
 Todos los usuarios podrán subir deterioros. 
 
-### Proyecto de actualizacion y dependiendo del tiempo 
-
 Todos los deterioros se quedarán subidos hasta que el administrador los elimine (se entiende que cuando los elimine será por que esta solucionado u otros).
 
+### Proyecto de actualizacion y dependiendo del tiempo 
 La aplicacion mas avanzada si acaba esa parte seria otro apartado donde se puedan ver las noticias  y eventos de Calamonte. Las noticias solo podrán ser subidas por un usuario que en este caso será el administrador (sera un correo especifico, para evitar  posibles noticias falsas). Los eventos por cualquier usuario.
 
 Cada noticia y evento tendrá una fecha de eliminación que no será publica para nadie solo será interna y se borrará automáticamente cuando llegue esa fecha.
