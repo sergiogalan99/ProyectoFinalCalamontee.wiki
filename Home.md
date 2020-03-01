@@ -21,23 +21,24 @@ Yo como usuario quiero acceder a la plataforma para gestionar mi perfil
 Conversation
 Lo primero que debe aparecer es la posibilidad de ingresar en el sistema con mi nombre de usuario y contraseña. 
 
-
-* ## HU Crear noticias 02
-Yo como administrador creo una noticia en la plataforma para satisfacer y dar a conocer las noticias a todo el pueblo
-
-Las eliminará el administrador
-
-* ## HU Crear eventos 03
-Yo como administrador y usuario creo una fiesta en la plataforma para todo el pueblo
-
-Se eliminaran automáticamente cuando llegue dicha fecha.
-
-* ## HU Crear Imperfecciones 03
+* ## HU Crear Imperfecciones 02
 Yo como usuario creo una imperfección en la plataforma la cual puede verse por cualquier tipo de persona. Estas imperfecciones irán acompañadas de una imagen(nativo) , mediante foto. Y de un API (mapa). 
 
 Las eliminará el administrador o el propio usuario.
 
+### Posibles actualizaciones 
+
+* ## HU Crear noticias 03
+Yo como administrador creo una noticia en la plataforma para satisfacer y dar a conocer las noticias a todo el pueblo
+
+Las eliminará el administrador
+
+* ## HU Crear eventos 04
+Yo como administrador y usuario creo una fiesta en la plataforma para todo el pueblo
+
 Se eliminaran automáticamente cuando llegue dicha fecha.
+
+
 
 
 
